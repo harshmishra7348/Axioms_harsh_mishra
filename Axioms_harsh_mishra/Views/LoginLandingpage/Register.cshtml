@@ -1,0 +1,37 @@
+﻿@{
+    ViewData["Title"] = "Register";
+}
+
+<style>
+    .form-box {
+        width: 350px;
+        margin: 80px auto;
+        padding: 25px;
+        border-radius: 10px;
+        background: rgba(0,0,0,0.2);
+        color: white;
+        backdrop-filter: blur(3px);
+        box-shadow: 0 0 10px black;
+    }
+</style>
+
+<div class="form-box">
+    <h2>Register</h2>
+
+    <form method="post" action="/Login_Register/Register">
+        <label>Username:</label>
+        <input name="UserName" type="text" placeholder="Enter Username" required />
+
+        <label>Email:</label>
+        <input name="Email" type="email" placeholder="Enter Email" required />
+
+        <label>Password:</label>
+        <input name="Password" type="password" placeholder="Enter Password" required />
+
+        <button type="submit">Register</button>
+    </form>
+
+    <div class="register-link" style="margin-top:15px; text-align:center;">
+        Already have an account? <a href="/Login_Register/Login">Login</a>
+    </div>
+</div>
